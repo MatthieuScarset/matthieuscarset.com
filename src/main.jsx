@@ -46,7 +46,7 @@ function App() {
   return (
     <div className="app-shell">
       <div className="grain" aria-hidden="true" />
-      <Header navigation={navigation} onHome={() => navigate('/')} />
+      <Header navigation={navigation} images={hero.images} activeImage={activeImage} onHome={() => navigate('/')} />
       <main id="top">
         {selectedProject ? <ProjectDetail project={selectedProject} detail={work.detail} onBack={() => navigate('/')} /> : <>
           <Hero profile={profile} hero={hero} activeImage={activeImage} />

@@ -27,6 +27,10 @@
   color:var(--acid);
 }
 
+.mobile-header-album {
+  display:none;
+}
+
 nav {
   gap:30px;
   display:flex;

@@ -6,6 +6,27 @@
   .site-header nav {
     display:none;
   }
+  .mobile-header-album {
+    width:34px;
+    height:34px;
+    border:1px solid var(--line);
+    border-radius:50%;
+    overflow:hidden;
+    display:block;
+    position:relative;
+  }
+  .mobile-header-album img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    position:absolute;
+    inset:0;
+    transition:opacity 1.2s ease;
+  }
+  .mobile-header-album img.is-active {
+    opacity:1;
+  }
   .header-cta {
     padding:9px;
   }

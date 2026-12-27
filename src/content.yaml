@@ -18,8 +18,10 @@ hero:
   cvCta: Download CV
   images:
     - src: /images/portrait-workspace.jpeg
+      mobileSrc: /images/mobile/portrait-workspace.jpeg
       alt: Matthieu Scarset working from his desk
     - src: /images/portrait-family.jpeg
+      mobileSrc: /images/mobile/portrait-family.jpeg
       alt: Matthieu Scarset with his children outdoors
 
 
