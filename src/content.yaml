@@ -1,0 +1,139 @@
+profile:
+  name: Matthieu Scarset
+  eyebrow: "Senior Software Engineer · Python · Backend · Cloud · Data · IA"
+  intro: "I build reliable systems, process data at scale and put AI to work for real business value. I favor simple solutions, clean code and pragmatic engineering."
+  location: "France · Rennes / Paris · remote or on-site"
+  email: m@matthieuscarset.com
+
+navigation:
+  about: About
+  work: Work
+  stack: Stack
+  contact: Contact
+  talk: Let's talk
+
+hero:
+  availability: Available for thoughtful projects
+  title: Building the quietly powerful web.
+  workCta: Explore my work
+  cvCta: Download CV
+  images:
+    - src: /images/portrait-workspace.jpeg
+      alt: Matthieu Scarset working from his desk
+    - src: /images/portrait-family.jpeg
+      alt: Matthieu Scarset with his children outdoors
+
+
+about:
+  label: "01 — A little context"
+  title: |
+    Do or do not.
+    There is no try.
+  text: "With more than 12 years of experience, I help teams to ship reliable systems, process data at scale and turn AI into useful products."
+  facts:
+    - number: "01"
+      text: |
+        Make it clear
+        before making it clever.
+    - number: "02"
+      text: |
+        Automate the repeatable,
+        protect the human.
+    - number: "03"
+      text: |
+        Leave systems better
+        than you found them.
+
+work:
+  label: "02 — Selected work"
+  note: A few directions I explore
+  projects:
+    - tag: AI · Data
+      title: Hybrid search for industrial knowledge
+      description: A search engine combining pgvector semantic retrieval and BM25 keyword ranking to navigate large document collections.
+    - tag: Cloud · Backend
+      title: Reliable systems at scale
+      description: Asynchronous FastAPI services and Prefect pipelines processing more than 50 million records and PDF documents on OpenShift and S3.
+    - tag: Innovation
+      title: OCR for nuclear archives
+      description: An AI-powered OCR and data extraction solution for millions of quality-assurance PDFs, awarded a bronze medal at EDF's internal innovation challenge.
+    - tag: Architecture
+      title: A personal RAG
+      description: A transparent knowledge layer around my CV, work and creations — starting with strong regex, then pgvector.
+
+skills:
+  label: "03 — The toolbox"
+  groups:
+    - All
+    - Backend
+    - Data
+    - AI
+    - Frontend
+    - Cloud
+    - Engineering
+  items:
+    - name: Python / FastAPI
+      group: Backend
+      level: Expert
+    - name: PHP / Symfony
+      group: Backend
+      level: Expert
+    - name: Drupal
+      group: Backend
+      level: Expert
+    - name: PostgreSQL / pgvector
+      group: Data
+      level: Advanced
+    - name: ETL / Prefect / S3
+      group: Data
+      level: Advanced
+    - name: LLMs / RAG / Agents
+      group: AI
+      level: Advanced
+    - name: Mistral / Pydantic AI
+      group: AI
+      level: Advanced
+    - name: React / Angular / Vue
+      group: Frontend
+      level: Advanced
+    - name: Docker / OpenShift / CI/CD
+      group: Cloud
+      level: Advanced
+    - name: AWS / GCP / Azure
+      group: Cloud
+      level: Advanced
+    - name: Testing / Quality / Security
+      group: Engineering
+      level: Advanced
+
+path:
+  label: "04 — The path"
+  experiences:
+    - period: 2025 — now
+      title: Senior Software Engineer · Assystem
+      description: "Backend, Cloud, Data Engineering and AI for EDF nuclear operations: asynchronous FastAPI microservices, 50M+ record ETL pipelines, hybrid pgvector/BM25 search, LLMs, RAG and AI agents."
+    - period: "2025"
+      title: Senior Software Engineer · Technical Lead · Eviden
+      description: "Led a major Drupal 8 to Drupal 11 migration and modernized an enterprise application for L'Oréal, including checkout redesign and a decoupled NestJS API integration."
+    - period: 2016 — 2025
+      title: Senior Fullstack Engineer · Independent Consultant
+      description: "Architecture, technical audits, B2B/B2C platforms, e-commerce, data migrations, ETL pipelines and cloud delivery for international agencies and enterprise organizations."
+    - period: 2023 — 2024
+      title: Senior Software Engineer · Drupal Expert · Orange Business
+      description: "Technical lead on a Drupal Site Factory powering more than 20 websites, with shared design systems, automated quality and mentoring across two teams."
+    - period: 2017 — 2018
+      title: Senior Fullstack Engineer · Appnovation
+      description: "Headless multi-tenant CMS and Acquia Site Factory for a large Canadian dairy cooperative, including PIM migration, Content Hub and Docker-based onboarding."
+    - period: 2011 — 2016
+      title: Fullstack Engineer · Digital Consultant
+      description: "Web, e-commerce, tourism and digital consulting across Niji, Capgemini, Agence IDIX, OlalaWeb and Pro Voyages Vacances."
+
+contact:
+  label: "05 — Start a conversation"
+  title: Have a good problem?
+  prompt: Ask me anything about my work
+  placeholder: "e.g. How do you approach a platform migration?"
+  note: This will connect to my personal knowledge base soon.
+
+footer:
+  copyright: ©

@@ -1,6 +1,6 @@
 /* TEAM */
 Name: Matthieu Scarset
-Role: Tech lead, Drupal expert, data engineer and full-stack developer
+Role: Senior Software Engineer — Python, Backend, Cloud, Data and AI
 Site: https://matthieuscarset.com
 Contact: m@matthieuscarset.com
 

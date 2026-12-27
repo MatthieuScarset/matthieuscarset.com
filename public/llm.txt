@@ -1,20 +1,22 @@
 # Matthieu Scarset
 
-> Tech lead, Drupal expert, data engineer and full-stack builder.
+> Senior Software Engineer focused on Python, backend, cloud, data and AI.
 
 ## About
 
-Matthieu designs resilient digital products where content, data and people meet.
-His work focuses on clear architecture, useful automation, maintainable systems
-and interfaces that remain understandable.
+Matthieu is a Senior Software Engineer with 12+ years of experience. He designs
+reliable backend systems, processes data at scale and turns AI into useful
+business products. His work focuses on clear architecture, clean code, useful
+automation and maintainable systems.
 
 ## Areas
 
-- Drupal and PHP architecture
-- Data engineering and Python
-- JavaScript and React product interfaces
-- Docker and delivery automation
-- Retrieval-augmented generation (RAG)
+- Python, FastAPI and asynchronous backend services
+- Data engineering, ETL, Prefect, Amazon S3 and PostgreSQL
+- LLMs, RAG, AI agents, hybrid search, OCR and MLOps
+- Cloud, Docker, OpenShift and CI/CD automation
+- TypeScript, JavaScript, React and Angular interfaces
+- PHP, Symfony and Drupal architecture
 
 ## Machine-readable resources
 
