@@ -3,7 +3,6 @@ profile:
   eyebrow: "Senior Software Engineer · Python · Backend · Cloud · Data · IA"
   intro: "I build reliable systems, process data at scale and put AI to work for real business value. I favor simple solutions, clean code and pragmatic engineering."
   location: "France · Rennes / Paris · remote or on-site"
-  email: m@matthieuscarset.com
 
 navigation:
   about: About
@@ -47,19 +46,49 @@ about:
 work:
   label: "02 — Selected work"
   note: A few directions I explore
+  detail:
+    back: Back to selected work
+    stack: Technologies
+    context: Context
+    approach: Approach
+    outcome: Outcome
   projects:
-    - tag: AI · Data
+    - slug: hybrid-search
+      tag: AI · Data
       title: Hybrid search for industrial knowledge
       description: A search engine combining pgvector semantic retrieval and BM25 keyword ranking to navigate large document collections.
-    - tag: Cloud · Backend
+      detail:
+        context: "Industrial teams need to find reliable information across large document and PDF collections."
+        approach: "Combine semantic retrieval with exact keyword ranking so domain language, identifiers and meaning all remain searchable."
+        outcome: "A pragmatic hybrid search foundation for RAG applications, with results that are easier to inspect and trust."
+        stack: PostgreSQL · pgvector · BM25 · Python · FastAPI
+    - slug: reliable-systems
+      tag: Cloud · Backend
       title: Reliable systems at scale
       description: Asynchronous FastAPI services and Prefect pipelines processing more than 50 million records and PDF documents on OpenShift and S3.
-    - tag: Innovation
+      detail:
+        context: "Operational data platforms must process large volumes while remaining observable, testable and maintainable."
+        approach: "Design asynchronous services and explicit data workflows, then automate quality checks, deployments and monitoring."
+        outcome: "Backend and data foundations that can absorb scale without making everyday engineering harder."
+        stack: Python · FastAPI · Prefect · Amazon S3 · OpenShift · Docker
+    - slug: ocr-archives
+      tag: Innovation
       title: OCR for nuclear archives
       description: An AI-powered OCR and data extraction solution for millions of quality-assurance PDFs, awarded a bronze medal at EDF's internal innovation challenge.
-    - tag: Architecture
+      detail:
+        context: "Twelve years of nuclear quality-assurance archives were locked inside millions of PDF documents."
+        approach: "Use OCR, extraction and AI-assisted classification to turn unstructured archives into searchable, reusable knowledge."
+        outcome: "A bronze-medal innovation project at EDF and a concrete path toward making large document archives useful."
+        stack: OCR · LLMs · Python · Mistral · Pydantic AI · MLflow
+    - slug: personal-rag
+      tag: Architecture
       title: A personal RAG
       description: A transparent knowledge layer around my CV, work and creations — starting with strong regex, then pgvector.
+      detail:
+        context: "A personal website should expose useful knowledge to people and machines without becoming opaque."
+        approach: "Start with deterministic regex retrieval, add structured content and progressively introduce embeddings and pgvector."
+        outcome: "A transparent personal knowledge base designed for useful answers, inspectable sources and controlled automation."
+        stack: React · FastAPI · Regex · PostgreSQL · pgvector · MCP
 
 skills:
   label: "03 — The toolbox"
@@ -131,9 +160,11 @@ path:
 contact:
   label: "05 — Start a conversation"
   title: Have a good problem?
-  prompt: Ask me anything about my work
-  placeholder: "e.g. How do you approach a platform migration?"
-  note: This will connect to my personal knowledge base soon.
+  phone: "+33 6 22 26 46 83"
+  email: "m@matthieuscarset.com"
+  phoneLabel: Call me
+  emailLabel: Email me
 
 footer:
   copyright: ©
+  contact: Contact

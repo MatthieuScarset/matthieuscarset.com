@@ -21,7 +21,7 @@ automation and maintainable systems.
 ## Machine-readable resources
 
 - Website: https://matthieuscarset.com/
-- Contact: mailto:m@matthieuscarset.com
+- Contact: https://matthieuscarset.com/#contact
 - Human-readable identity: https://matthieuscarset.com/humans.txt
 
 This file is a concise orientation document, not an exhaustive CV.

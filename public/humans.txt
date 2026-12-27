@@ -2,7 +2,7 @@
 Name: Matthieu Scarset
 Role: Senior Software Engineer — Python, Backend, Cloud, Data and AI
 Site: https://matthieuscarset.com
-Contact: m@matthieuscarset.com
+Contact: https://matthieuscarset.com/#contact
 
 /* SITE */
 Standards: HTML, CSS, JavaScript
