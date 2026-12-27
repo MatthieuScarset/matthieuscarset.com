@@ -1,0 +1,25 @@
+# Matthieu Scarset
+
+> Tech lead, Drupal expert, data engineer and full-stack builder.
+
+## About
+
+Matthieu designs resilient digital products where content, data and people meet.
+His work focuses on clear architecture, useful automation, maintainable systems
+and interfaces that remain understandable.
+
+## Areas
+
+- Drupal and PHP architecture
+- Data engineering and Python
+- JavaScript and React product interfaces
+- Docker and delivery automation
+- Retrieval-augmented generation (RAG)
+
+## Machine-readable resources
+
+- Website: https://matthieuscarset.com/
+- Contact: mailto:m@matthieuscarset.com
+- Human-readable identity: https://matthieuscarset.com/humans.txt
+
+This file is a concise orientation document, not an exhaustive CV.

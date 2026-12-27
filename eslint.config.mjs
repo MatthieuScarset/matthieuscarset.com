@@ -3,5 +3,17 @@ import globals from "globals";
 import { defineConfig } from "eslint/config";
 
 export default defineConfig([
-  { files: ["**/*.{js,mjs,cjs}"], plugins: { js }, extends: ["js/recommended"], languageOptions: { globals: globals.browser } },
+  {
+    ignores: ["vendor/**", "node_modules/**", "web/core/**", "web/modules/contrib/**", "web/themes/contrib/**", "dist/**"],
+  },
+  {
+    files: ["src/**/*.{js,jsx}", "vite.config.js", "eslint.config.mjs"],
+    plugins: { js },
+    extends: ["js/recommended"],
+    languageOptions: {
+      globals: { ...globals.browser, ...globals.node },
+      parserOptions: { ecmaFeatures: { jsx: true } },
+    },
+    rules: { "no-unused-vars": "off" },
+  },
 ]);

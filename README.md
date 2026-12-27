@@ -1,42 +1,31 @@
-# Drupal project template
+# matthieuscarset.com
 
-Get a working Drupal website locally in minutes with this fine-tuned template.
+Personal portfolio and knowledge base for Matthieu Scarset.
 
-Based on the great [Drupal Composer project](https://github.com/drupal-composer/drupal-project).
+## Stack
 
-## Requirement
+- React + Vite for the static, interactive portfolio
+- FastAPI for the personal RAG API (next phase)
+- Regex retrieval first, then PostgreSQL + pgvector
+- Docker images for local development and deployment
 
-Install [Lando](https://docs.lando.dev/drupal/) on your machine.
-
-## Usage
-
-Click on the button _Use this template_ to generate your own project, then:
+## Frontend
 
 ```bash
-git clone git@github.com:<UsernameOrOrganization>/drupal-template.git matthieuscarset
-
-cd matthieuscarset
-
-# Replace the project name (i.e. 'matthieuscarset').
-code .env.example    # ->  DRUSH_OPTIONS_URI=https://matthieuscarset.lndo.site
-code .lando.yml      # ->  name: matthieuscarset
-
-# Create your env file now
-cp .env.example .env
-
-# Commit your changes
-git add . && git commit -m "Rename project" && git push
-
-# Start the project
-lando start
-
-# Download dependencies
-lando composer install -o
-
-# Install Drupal
-lando drush site:install --existing-config -y
-lando drush user:password admin admin
-lando drush user:login # -> Ctrl+Click the URL to open your site :)
+npm install
+npm run dev
 ```
 
-Start to build things!
+Build the static site:
+
+```bash
+npm run build
+```
+
+Build and run the production image:
+
+```bash
+docker compose up --build
+```
+
+The machine-readable resources are available at `/llm.txt` and `/humans.txt`.

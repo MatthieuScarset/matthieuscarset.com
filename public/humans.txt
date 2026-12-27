@@ -1,0 +1,13 @@
+/* TEAM */
+Name: Matthieu Scarset
+Role: Tech lead, Drupal expert, data engineer and full-stack developer
+Site: https://matthieuscarset.com
+Contact: m@matthieuscarset.com
+
+/* SITE */
+Standards: HTML, CSS, JavaScript
+Architecture: React static frontend, FastAPI backend (planned)
+Last update: 2026-12
+
+/* THANKS */
+Built with curiosity, care and open web standards.
